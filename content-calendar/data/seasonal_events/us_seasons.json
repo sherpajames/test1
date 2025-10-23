@@ -1,0 +1,440 @@
+{
+  "hvac": {
+    "spring": [
+      {
+        "event": "AC preparation",
+        "timing": "March-April",
+        "urgency": "high",
+        "description": "Pre-summer AC checkup and maintenance"
+      },
+      {
+        "event": "spring cleaning",
+        "timing": "April-May",
+        "urgency": "medium",
+        "description": "Air duct cleaning and filter replacement season"
+      },
+      {
+        "event": "allergy season",
+        "timing": "March-May",
+        "urgency": "high",
+        "description": "Indoor air quality and filtration focus"
+      },
+      {
+        "event": "humidity control",
+        "timing": "April-May",
+        "urgency": "medium",
+        "description": "Dehumidifier setup and humidity management"
+      }
+    ],
+    "summer": [
+      {
+        "event": "peak cooling season",
+        "timing": "June-August",
+        "urgency": "critical",
+        "description": "AC performance and energy efficiency peak demand"
+      },
+      {
+        "event": "vacation preparation",
+        "timing": "May-June",
+        "urgency": "medium",
+        "description": "Pre-vacation HVAC settings and maintenance"
+      },
+      {
+        "event": "energy bills spike",
+        "timing": "July-August",
+        "urgency": "high",
+        "description": "Energy saving tips and efficient operation"
+      },
+      {
+        "event": "heat wave preparedness",
+        "timing": "June-August",
+        "urgency": "critical",
+        "description": "Emergency cooling and system reliability"
+      }
+    ],
+    "fall": [
+      {
+        "event": "heating system prep",
+        "timing": "September-October",
+        "urgency": "high",
+        "description": "Pre-winter heating inspection and maintenance"
+      },
+      {
+        "event": "winterization",
+        "timing": "October-November",
+        "urgency": "high",
+        "description": "System winterization and preparation"
+      },
+      {
+        "event": "thermostat programming",
+        "timing": "September-October",
+        "urgency": "medium",
+        "description": "Fall thermostat adjustments and smart thermostat setup"
+      },
+      {
+        "event": "indoor air quality",
+        "timing": "October-November",
+        "urgency": "medium",
+        "description": "Pre-winter IAQ improvements as homes seal up"
+      }
+    ],
+    "winter": [
+      {
+        "event": "emergency heating",
+        "timing": "December-February",
+        "urgency": "critical",
+        "description": "Heating system failures and emergency service"
+      },
+      {
+        "event": "cold weather tips",
+        "timing": "January-February",
+        "urgency": "medium",
+        "description": "Freeze prevention and energy conservation"
+      },
+      {
+        "event": "carbon monoxide safety",
+        "timing": "November-January",
+        "urgency": "high",
+        "description": "CO detector checks and heating system safety"
+      },
+      {
+        "event": "pipe freeze prevention",
+        "timing": "December-February",
+        "urgency": "high",
+        "description": "Protecting pipes and maintaining heat"
+      }
+    ]
+  },
+  "plumbing": {
+    "spring": [
+      {
+        "event": "outdoor plumbing prep",
+        "timing": "March-April",
+        "urgency": "high",
+        "description": "Outdoor faucet, sprinkler, and hose setup"
+      },
+      {
+        "event": "water heater maintenance",
+        "timing": "April-May",
+        "urgency": "medium",
+        "description": "Spring water heater flush and inspection"
+      },
+      {
+        "event": "sump pump testing",
+        "timing": "March-April",
+        "urgency": "high",
+        "description": "Pre-spring rain sump pump preparation"
+      },
+      {
+        "event": "drain cleaning",
+        "timing": "April-May",
+        "urgency": "medium",
+        "description": "Preventive drain maintenance season"
+      }
+    ],
+    "summer": [
+      {
+        "event": "vacation plumbing prep",
+        "timing": "May-July",
+        "urgency": "medium",
+        "description": "Pre-vacation plumbing shutdown procedures"
+      },
+      {
+        "event": "outdoor water usage",
+        "timing": "June-August",
+        "urgency": "medium",
+        "description": "Garden hoses, sprinklers, outdoor showers"
+      },
+      {
+        "event": "garbage disposal maintenance",
+        "timing": "June-August",
+        "urgency": "low",
+        "description": "Summer entertaining and disposal care"
+      },
+      {
+        "event": "water conservation",
+        "timing": "July-August",
+        "urgency": "medium",
+        "description": "Water-saving tips during peak usage"
+      }
+    ],
+    "fall": [
+      {
+        "event": "winterizing outdoor plumbing",
+        "timing": "September-October",
+        "urgency": "high",
+        "description": "Shutting down outdoor faucets and sprinklers"
+      },
+      {
+        "event": "water heater prep",
+        "timing": "October-November",
+        "urgency": "high",
+        "description": "Pre-winter water heater inspection"
+      },
+      {
+        "event": "gutter and downspout cleaning",
+        "timing": "October-November",
+        "urgency": "medium",
+        "description": "Preventing water damage from fall leaves"
+      },
+      {
+        "event": "leak detection",
+        "timing": "September-October",
+        "urgency": "medium",
+        "description": "Pre-winter leak identification and repair"
+      }
+    ],
+    "winter": [
+      {
+        "event": "frozen pipe prevention",
+        "timing": "December-February",
+        "urgency": "critical",
+        "description": "Preventing and thawing frozen pipes"
+      },
+      {
+        "event": "emergency plumbing",
+        "timing": "December-February",
+        "urgency": "critical",
+        "description": "Winter plumbing emergencies and burst pipes"
+      },
+      {
+        "event": "water heater demand",
+        "timing": "November-January",
+        "urgency": "high",
+        "description": "Peak water heater usage and maintenance"
+      },
+      {
+        "event": "insulation tips",
+        "timing": "November-December",
+        "urgency": "high",
+        "description": "Pipe insulation and freeze protection"
+      }
+    ]
+  },
+  "electrical": {
+    "spring": [
+      {
+        "event": "outdoor lighting setup",
+        "timing": "March-April",
+        "urgency": "medium",
+        "description": "Landscape and patio lighting installation"
+      },
+      {
+        "event": "spring storm prep",
+        "timing": "April-May",
+        "urgency": "high",
+        "description": "Surge protection and electrical safety"
+      },
+      {
+        "event": "ceiling fan installation",
+        "timing": "April-May",
+        "urgency": "medium",
+        "description": "Summer cooling preparation"
+      },
+      {
+        "event": "panel inspection",
+        "timing": "March-May",
+        "urgency": "medium",
+        "description": "Electrical panel maintenance season"
+      }
+    ],
+    "summer": [
+      {
+        "event": "energy efficiency",
+        "timing": "June-August",
+        "urgency": "high",
+        "description": "Reducing electrical costs during peak AC use"
+      },
+      {
+        "event": "outdoor outlet safety",
+        "timing": "June-August",
+        "urgency": "medium",
+        "description": "GFCI outlets and outdoor electrical safety"
+      },
+      {
+        "event": "storm damage repair",
+        "timing": "June-August",
+        "urgency": "high",
+        "description": "Summer storm electrical damage"
+      },
+      {
+        "event": "generator installation",
+        "timing": "May-July",
+        "urgency": "medium",
+        "description": "Backup power for storm season"
+      }
+    ],
+    "fall": [
+      {
+        "event": "holiday lighting prep",
+        "timing": "October-November",
+        "urgency": "medium",
+        "description": "Preparing for holiday light installations"
+      },
+      {
+        "event": "heating system electrical",
+        "timing": "September-October",
+        "urgency": "high",
+        "description": "Electrical prep for heating season"
+      },
+      {
+        "event": "indoor lighting upgrades",
+        "timing": "October-November",
+        "urgency": "low",
+        "description": "Fall lighting improvements as days shorten"
+      },
+      {
+        "event": "smoke detector maintenance",
+        "timing": "November",
+        "urgency": "high",
+        "description": "Annual smoke detector testing (daylight saving)"
+      }
+    ],
+    "winter": [
+      {
+        "event": "holiday electrical safety",
+        "timing": "December",
+        "urgency": "high",
+        "description": "Safe holiday lighting and decoration"
+      },
+      {
+        "event": "heating electrical issues",
+        "timing": "December-February",
+        "urgency": "critical",
+        "description": "Electrical problems with heating systems"
+      },
+      {
+        "event": "generator maintenance",
+        "timing": "January-February",
+        "urgency": "medium",
+        "description": "Winter storm backup power"
+      },
+      {
+        "event": "circuit overload prevention",
+        "timing": "December-January",
+        "urgency": "high",
+        "description": "Managing increased electrical load from heating"
+      }
+    ]
+  },
+  "medspa": {
+    "spring": [
+      {
+        "event": "wedding season prep",
+        "timing": "March-May",
+        "urgency": "high",
+        "description": "Pre-wedding beauty treatments and packages"
+      },
+      {
+        "event": "summer body prep",
+        "timing": "April-May",
+        "urgency": "high",
+        "description": "Body contouring and skin prep for summer"
+      },
+      {
+        "event": "spring refresh",
+        "timing": "March-April",
+        "urgency": "medium",
+        "description": "Facial rejuvenation and skin renewal"
+      },
+      {
+        "event": "allergy skin care",
+        "timing": "March-May",
+        "urgency": "medium",
+        "description": "Managing spring allergies and skin sensitivity"
+      }
+    ],
+    "summer": [
+      {
+        "event": "sun damage treatment",
+        "timing": "June-August",
+        "urgency": "high",
+        "description": "Treating and preventing sun damage"
+      },
+      {
+        "event": "vacation-ready treatments",
+        "timing": "May-July",
+        "urgency": "high",
+        "description": "Quick treatments before summer vacations"
+      },
+      {
+        "event": "laser hair removal",
+        "timing": "June-August",
+        "urgency": "medium",
+        "description": "Peak season for hair removal"
+      },
+      {
+        "event": "hydration treatments",
+        "timing": "July-August",
+        "urgency": "medium",
+        "description": "Combating summer dehydration effects"
+      }
+    ],
+    "fall": [
+      {
+        "event": "skin recovery",
+        "timing": "September-October",
+        "urgency": "high",
+        "description": "Post-summer skin repair and rejuvenation"
+      },
+      {
+        "event": "holiday party prep",
+        "timing": "October-November",
+        "urgency": "high",
+        "description": "Pre-holiday beauty treatments"
+      },
+      {
+        "event": "chemical peel season",
+        "timing": "September-November",
+        "urgency": "medium",
+        "description": "Optimal time for deeper treatments"
+      },
+      {
+        "event": "preventative Botox",
+        "timing": "October-November",
+        "urgency": "medium",
+        "description": "Pre-holiday wrinkle prevention"
+      }
+    ],
+    "winter": [
+      {
+        "event": "dry skin treatments",
+        "timing": "December-February",
+        "urgency": "high",
+        "description": "Winter skin hydration and care"
+      },
+      {
+        "event": "holiday glam",
+        "timing": "December",
+        "urgency": "high",
+        "description": "Holiday event preparation"
+      },
+      {
+        "event": "New Year transformation",
+        "timing": "January",
+        "urgency": "high",
+        "description": "New Year self-improvement treatments"
+      },
+      {
+        "event": "Valentine's prep",
+        "timing": "January-February",
+        "urgency": "medium",
+        "description": "Pre-Valentine's Day beauty treatments"
+      }
+    ]
+  },
+  "holidays": {
+    "january": ["New Year", "Martin Luther King Jr. Day"],
+    "february": ["Valentine's Day", "Presidents Day"],
+    "march": ["St. Patrick's Day", "Spring Equinox"],
+    "april": ["Easter (varies)", "Tax Day", "Earth Day"],
+    "may": ["Mother's Day", "Memorial Day"],
+    "june": ["Father's Day", "Summer Solstice"],
+    "july": ["Independence Day"],
+    "august": ["Back to School"],
+    "september": ["Labor Day", "Fall Equinox"],
+    "october": ["Halloween"],
+    "november": ["Veterans Day", "Thanksgiving", "Black Friday"],
+    "december": ["Christmas", "Hanukkah", "New Year's Eve", "Winter Solstice"]
+  }
+}
